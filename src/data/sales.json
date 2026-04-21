@@ -1,0 +1,23 @@
+[
+  {
+    "id": 2,
+    "product": "Mouse",
+    "category": "Eletronics",
+    "quantity": 5,
+    "price": 100
+  },
+  {
+    "id": 3,
+    "product": "Headset Gamer",
+    "category": "Eletronics",
+    "quantity": 4,
+    "price": 250
+  },
+  {
+    "id": 4,
+    "product": "Keyboard",
+    "category": "Electronics",
+    "quantity": 3,
+    "price": 250
+  }
+]
